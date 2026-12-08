@@ -8,16 +8,21 @@ holding the entry line for the bounty.
 import os
 import pathlib
 
-# The entry itself, kept as a list of clauses so the sentence stays
-# readable in the source while the output is a single line.
-PARTS = [
-    "Every morning at 08:00 UTC: fetch SOL spot and perps, DEX volume, the top 20 token flows, fresh pairs and whale wallets; score each 0-10 for momentum, liquidity and narrative; keep the top three and draft a three-bullet brief stating entry, target and invalidation; ping only when a score hits 7 or whale flow flips; record each alert's outcome and re-weight the scores every Sunday.",
-]
+# The entry itself: one plain string, so the output formula is exactly
+# what was written — no joining, no surprises.
+ENTRY_LINE = (
+    "Every morning at 08:00 UTC: pull SOL spot and perps, DEX volume, "
+    "top-20 token flows, fresh pairs and whale wallets; score each 0-10 on "
+    "momentum, liquidity and narrative; shortlist the top three and write a "
+    "three-bullet brief with entry, target and invalidation; alert only on "
+    "a score of 7+ or a whale-flow flip; log every alert's outcome and "
+    "re-weight the scores each Sunday, so the formula learns what worked."
+)
 
 
 def build_line():
-    """Join the clauses into the single output line."""
-    return " ".join(part.strip() for part in PARTS)
+    """Return the single output line, trimmed of stray whitespace."""
+    return ENTRY_LINE.strip()
 
 
 def write_entry():
