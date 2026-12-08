@@ -15,8 +15,9 @@ ENTRY_LINE = (
     "top-20 token flows, fresh pairs and whale wallets; score each 0-10 on "
     "momentum, liquidity and narrative; shortlist the top three and write a "
     "three-bullet brief with entry, target and invalidation; alert only on "
-    "a score of 7+ or a whale-flow flip; log every alert's outcome and "
-    "re-weight the scores each Sunday, so the formula learns what worked."
+    "a score of 7+ or a whale-flow flip, never on noise; log every alert's outcome and "
+    "re-weight the scores each Sunday, so the formula learns what actually "
+    "worked."
 )
 
 
